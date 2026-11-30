@@ -12,7 +12,7 @@ These days I'm also spending time on graph algorithms and ML for recommender sys
 
 ### What I'm working on
 
-- **[Dynamic GraphHash](https://github.com/azad71/REPO_NAME)**: code for a research paper I'm writing. It extends GraphHash (graph-clustering-based embedding compression for recommender systems) so it can handle new users and items and clusters that drift over time, using incremental Louvain/Leiden. Evaluated on Gowalla, Yelp and Amazon Books. *(paper in preparation)*
+- **[Dynamic GraphHash](https://github.com/azad71/Dynamic-GraphHash)**: code for a research paper I'm writing. It extends GraphHash (graph-clustering-based embedding compression for recommender systems) so it can handle new users and items and clusters that drift over time, using incremental Louvain/Leiden. Evaluated on Gowalla, Yelp and Amazon Books. *(paper in preparation)*
 
 
 
