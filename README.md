@@ -1,6 +1,6 @@
 ## Hi, I'm Azad 👋
 
-I'm a backend engineer from Dhaka. For the last six years I've been building services that people actually lean on: order systems for retail, payments and notifications for restaurants and stadiums, and video consultations for healthcare.
+I'm a fullstack engineer from Dhaka. For the last six years I've been building services that people actually lean on: order systems for retail, payments and notifications for restaurants and stadiums, and video consultations for healthcare.
 
 Most of my work happens in **Go**, **Node.js/TypeScript** and **Python**. The part I enjoy most is the investigation: a service gets slow or flaky, and I get to work out why. A few things I'm happy with:
 
